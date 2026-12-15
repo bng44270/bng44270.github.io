@@ -1,0 +1,40 @@
+<html>
+<head>
+<title>DragDoc demo</title>
+<script type="text/javascript" src="/js/dragdoc.js"></script>
+</head>
+<body>
+	<div style="width:600px;">
+	Select an item from the dro to illustrate some cool properties of the square root of 2.<br/>
+	<ol>
+	<li>Embedded squares - the inner most square is a 1x1 (the diagonal is sqrt of 2).  The square that embeds the 1x1 square has a side length of sqrt 2 and a diagonal of 2.  Each square is placed at a 45 degree angle fom he square it embeds.s and continues
+	<li>Diagonals and Spirals - the inner most square is a 1x1 square.  The subsequent squares are place diractly on the diagonal at a 45 degree angle of the smaller square and continues.  The spiral (in blue) runs from the midpoint of the diagonal that creates the first size of the square.
+	</ol>
+	</div><br/>
+	<select id="graphics"><option value="NONE">Select a graphic</option><option value="images/root-2-squares.svg">Embedded Squares</option><option value="images/root-2-spiral.svg">Diagonals and Spiral</option></select><br/><br/>
+	<div id="container"></div>
+	<script type="text/javascript">
+		var docInst = null;
+		document.body.onload = function() {
+			document.getElementById("graphics").onclick = function() {
+				document.getElementById("container").textContent = "";
+				var sel = document.getElementById("graphics").value;
+				if (sel != "NONE") {
+					docInst = new DragDoc('container',sel,{
+						height : '600px',
+						width : '600px',
+						borderRadius : '50px',
+						border : '2px solid #000000'
+					},{
+						'top': '-1209px',
+						left: '-1196px',
+						transform : 'scale(3)'
+					});
+					
+					document.getElementById("graphics").value = "NONE";
+				}
+			};
+		};
+	</script>
+</body>
+</html>
