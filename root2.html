@@ -13,14 +13,15 @@
 	</div><br/>
 	<select id="graphics"><option value="NONE">Select a graphic</option><option value="images/root-2-squares.svg">Embedded Squares</option><option value="images/root-2-spiral.svg">Diagonals and Spiral</option></select><br/><br/>
 	<div id="container"></div>
+	<a href="" target="_blank" id="svglink" download></a>
 	<script type="text/javascript">
 		var docInst = null;
 		document.body.onload = function() {
 			document.getElementById("graphics").onclick = function() {
 				document.getElementById("container").textContent = "";
-				var sel = document.getElementById("graphics").value;
-				if (sel != "NONE") {
-					docInst = new DragDoc('container',sel,{
+				var svgsel = document.getElementById("graphics");
+				if (svgsel.value != "NONE") {
+					docInst = new DragDoc('container',svgsel,{
 						height : '600px',
 						width : '600px',
 						borderRadius : '50px',
@@ -31,6 +32,10 @@
 						transform : 'scale(3)'
 					});
 					
+					var svgname = svgsel.options[svgsel.selectedIndex].text;
+					document.getElementById("svglink").href = svgsel.value;
+					document.getElementById("svglink").innerText = "Download " + svgname + " SVG File";
+
 					document.getElementById("graphics").value = "NONE";
 				}
 			};
