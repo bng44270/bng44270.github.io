@@ -1,0 +1,415 @@
+<html>
+<head>
+<title>3x3 Grid</title>
+<style>
+table {
+    border: 2px solid #000000;
+    padding:4px;
+}
+td {
+  border: 1px solid #000000; /* Adds borders to header and data cells */
+  padding: 4px;           /* Adds space inside each cell */
+}
+</style>
+</head>
+<body>
+Something we all have seen is a calculator keypad.  A 3x3 grid of numbers arranged a follows:<br/><br/>
+<img src="images/calc.gif" /><br/>
+<i>Figure 1</i><br/><br/>
+This grid has a special property.  If you use this grid to create 12 – 2 digit numbers based on the adjacent horizontal pairs of numbers and find their sum and then create 12 – 2 digit numbers based on the adjacent vertical pairs of numbers and find their sum, these two sums will be equal.  This property extends to any 3x3 grid of sequential numbers arranged in this format:<br/><br/>
+<img src="images/grid.gif" /><br/>
+<i>Figure 2</i><br/><br/>
+Proof:<br/>
+<ol>
+<li>Identify the vertically adjacent two-digit numbers using their variable form from Figure 2:<br/>
+<img src="images/vert.gif" /><br/><br/>
+<table>
+<tr>
+<td>
+<b>Orientation</b>
+</td>
+<td>
+<b>Variable Form (Figure 2)</b>
+</td>
+<td>
+<b>Numeric form (Figure 1)</b>
+</td>
+</tr>
+<tr>
+<td>
+lower-to-upper
+</td>
+<td>
+10x + x + 3
+</td>
+<td>
+14
+</td>
+</tr>
+<tr>
+<td>
+lower-to-upper
+</td>
+<td>
+10x + 10 + x + 4
+</td>
+<td>
+25
+</td>
+</tr>
+<tr>
+<td>
+lower-to-upper
+</td>
+<td>
+10x + 20 + x + 5
+</td>
+<td>
+36
+</td>
+</tr>
+<tr>
+<td>
+lower-to-upper
+</td>
+<td>
+10x + 30 + x + 6
+</td>
+<td>
+47
+</td>
+</tr>
+<tr>
+<td>
+lower-to-upper
+</td>
+<td>
+10x + 40 + x + 7
+</td>
+<td>
+58
+</td>
+</tr>
+<tr>
+<td>
+lower-to-upper
+</td>
+<td>
+10x + 50 + x + 8
+</td>
+<td>
+69
+</td>
+</tr>
+<tr>
+<td>
+upper-to-lower
+</td>
+<td>
+10x + 60 + x + 3
+</td>
+<td>
+74
+</td>
+</tr>
+<tr>
+<td>
+upper-to-lower
+</td>
+<td>
+10x + 70 + x + 4
+</td>
+<td>
+85
+</td>
+</tr>
+<tr>
+<td>
+upper-to-lower
+</td>
+<td>
+10x + 80 + x + 5
+</td>
+<td>
+96
+</td>
+</tr>
+<tr>
+<td>
+upper-to-lower
+</td>
+<td>
+10x + 30 + x
+</td>
+<td>
+41
+</td>
+</tr>
+<tr>
+<td>
+upper-to-lower
+</td>
+<td>
+10x + 40 + x + 1
+</td>
+<td>
+52
+</td>
+</tr>
+<tr>
+<td>
+upper-to-lower
+</td>
+<td>
+10x + 50 + x + 2
+</td>
+<td>
+63
+</td>
+</tr>
+<tr>
+<td style="text-align:right;">
+<b>Totals</b>
+</td>
+<td>
+132x + 528
+</td>
+<td>
+660
+</td>
+</tr>
+</table><br/>
+<li>Identify the horizontally adjacent two-digit numbers using their variable form from Figure 2:<br/>
+<img src="images/horiz.gif" /><br/><br/>
+<table>
+<tr>
+<td>
+<b>Orientation</b>
+</td>
+<td>
+<b>Variable Form (Figure 2)</b>
+</td>
+<td>
+<b>Numeric form (Figure 1)</b>
+</td>
+</tr>
+<tr>
+<td>
+right-to-left
+</td>
+<td>
+10x + x + 1
+</td>
+<td>
+12
+</td>
+</tr>
+<tr>
+<td>
+right-to-left
+</td>
+<td>
+10x + 10 + x + 2
+</td>
+<td>
+23
+</td>
+</tr>
+<tr>
+<td>
+right-to-left
+</td>
+<td>
+10x + 30 + x + 4
+</td>
+<td>
+45
+</td>
+</tr>
+<tr>
+<td>
+right-to-left
+</td>
+<td>
+10x + 40 + x + 5
+</td>
+<td>
+56
+</td>
+</tr>
+<tr>
+<td>
+right-to-left
+</td>
+<td>
+10x + 60 + x + 7
+</td>
+<td>
+78
+</td>
+</tr>
+<tr>
+<td>
+right-to-left
+</td>
+<td>
+10x + 70 + x + 8
+</td>
+<td>
+89
+</td>
+</tr>
+<tr>
+<td>
+left-to-right
+</td>
+<td>
+10x + 80 + x + 7
+</td>
+<td>
+98
+</td>
+</tr>
+<tr>
+<td>
+left-to-right
+</td>
+<td>
+10x + 70 + x + 6
+</td>
+<td>
+87
+</td>
+</tr>
+<tr>
+<td>
+left-to-right
+</td>
+<td>
+10x + 50 + x + 4
+</td>
+<td>
+65
+</td>
+</tr>
+<tr>
+<td>
+left-to-right
+</td>
+<td>
+10x + 40 + x + 3
+</td>
+<td>
+54
+</td>
+</tr>
+<tr>
+<td>
+left-to-right
+</td>
+<td>
+10x + 20 + x + 1
+</td>
+<td>
+32
+</td>
+</tr>
+<tr>
+<td>
+left-to-right
+</td>
+<td>
+10x + 10 + x
+</td>
+<td>
+21
+</td>
+</tr>
+<tr>
+<td style="text-align:right;">
+<b>Totals</b>
+</td>
+<td>
+132x + 528
+</td>
+<td>
+660
+</td>
+</tr>
+</table><br/>
+<li>Note that in each line of the Proof.1 and Proof.2 tables (including the Total lines), if you set the Figure 2 value equal to the Figure 1 value and solve for “x” the result will always be the value of “x” in the grid (in the of Figure 1 values, “x” will always evaluate to 1).  To further prove this, the final equation, 132x + 528, may be set to any horizontal or vertical total and the result will always the value of "x" in the grid.
+</ol><br/>
+<h2>Example:</h2><br/>
+<label for="vert">Vertical Total</label><input type="number" id="vert" readonly /><br/>
+<label for="horiz">Horizontal Total</label><input type="number" id="horiz" readonly /><br/>
+<table>
+<tr>
+<td><input type="number" id="x6" readonly /></td>
+<td><input type="number" id="x7" readonly /></td>
+<td><input type="number" id="x8" readonly /></td>
+</tr>
+<tr>
+<td><input type="number" id="x3" readonly /></td>
+<td><input type="number" id="x4" readonly /></td>
+<td><input type="number" id="x5" readonly /></td>
+</tr>
+<tr>
+<td><input type="number" id="startx" placeholder="First Number" /></td>
+<td><input type="number" id="x1" readonly /></td>
+<td><input type="number" id="x2" readonly /></td>
+</tr>
+</table>
+<script type="text/javascript">
+function recalcGrid() {
+    /*
+    
+        |-----|-----|-----|
+        | x6  | x7  | x8  |
+        |-----|-----|-----|
+        | x3  | x4  | x5  |
+        |-----|-----|-----|
+        |  x  | x1  | x2  |
+        |-----|-----|-----|
+    
+    */
+    var x = parseInt(document.getElementById('startx').value);
+    var x1 = parseInt(document.getElementById('x1').value);
+    var x2 = parseInt(document.getElementById('x2').value);
+    var x3 = parseInt(document.getElementById('x3').value);
+    var x4 = parseInt(document.getElementById('x4').value);
+    var x5 = parseInt(document.getElementById('x5').value);
+    var x6 = parseInt(document.getElementById('x6').value);
+    var x7 = parseInt(document.getElementById('x7').value);
+    var x8 = parseInt(document.getElementById('x8').value);
+    
+    var vtb = (10*x3) + x + (10*x4) + x1 + (10*x5) + x2 + (10*x6) + x3 + (10*x7) + x4 + (10*x8) + x5;
+    var vbt = (10*x) + x3 + (10*x1) + x4 + (10*x2) + x5 + (10*x3) + x6 + (10*x4) + x7 + (10*x5) + x8;
+    var hrl = (10*x) + x1 + (10*x1) + x2 + (10*x3) + x4 + (10*x4) + x5 + (10*x6) + x7 + (10*x7) + x8;
+    var hlr = (10*x1) + x + (10*x2) + x1 + (10*x4) + x3 + (10*x5) + x4 + (10*x7) + x6 + (10*x8) + x7;
+    
+    var vert = vtb + vbt;
+    var horiz = hrl + hlr;
+    
+    document.getElementById('horiz').value = horiz;
+    document.getElementById('vert').value = vert;
+}
+
+document.body.onload = function() {
+    var startElem = document.getElementById('startx');
+    startElem.addEventListener('input',(e) => {
+        var xval = parseInt(startElem.value);
+        for (var i = 1; i <= 8; i++) {
+            var fieldid = ("x" + i.toString());
+            var fieldval = xval + i;
+            document.getElementById(fieldid).value = fieldval;
+        }
+        
+        recalcGrid();
+    });
+    
+    startElem.value = 1;
+    startElem.dispatchEvent(new Event("input"));
+};
+</script>
+</body>
+</html
