@@ -21,7 +21,7 @@
 				document.getElementById("container").textContent = "";
 				var svgsel = document.getElementById("graphics");
 				if (svgsel.value != "NONE") {
-					docInst = new DragDoc('container',svgsel,{
+					docInst = new DragDoc('container',svgsel.value,{
 						height : '600px',
 						width : '600px',
 						borderRadius : '50px',
