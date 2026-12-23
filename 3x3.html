@@ -399,16 +399,24 @@ function recalcGrid() {
 }
 
 document.body.onload = function() {
+    document.pval = 0;
     var startElem = document.getElementById('startx');
     startElem.addEventListener('input',(e) => {
         var xval = parseInt(startElem.value);
-        for (var i = 1; i <= 8; i++) {
-            var fieldid = ("x" + i.toString());
-            var fieldval = xval + i;
-            document.getElementById(fieldid).value = fieldval;
-        }
-        
-        recalcGrid();
+	    if (xval > ((2**53)-1)) {
+	        alert("That number is too big.  Reverting.");
+            startElem.value = 1;
+            startElem.dispatchEvent(new Event("input"));
+	    }
+	    else {
+            for (var i = 1; i <= 8; i++) {
+                var fieldid = ("x" + i.toString());
+                var fieldval = xval + i;
+                document.getElementById(fieldid).value = fieldval;
+            }
+            
+            recalcGrid();
+	    }
     });
     
     startElem.value = 1;
