@@ -16,10 +16,11 @@ input#startx {
 </style>
 </head>
 <body>
+<div style="width:1024px">
 Something we all have seen is a calculator keypad.  A 3x3 grid of numbers arranged a follows:<br/><br/>
 <img src="images/calc.gif" /><br/>
 Figure 1<br/><br/>
-This grid has a special property.  If you use this grid to create 12 – 2 digit numbers based on the adjacent horizontal pairs of numbers and find their sum and then create 12 – 2 digit numbers based on the adjacent vertical pairs of numbers and find their sum, these two sums will be equal.  This property extends to any 3x3 grid of sequential numbers arranged in this format:<br/><br/>
+This grid has a special property.  If you use this grid to create 12 - 2 digit numbers based on the adjacent horizontal pairs of numbers and find their sum and then create 12 - 2 digit numbers based on the adjacent vertical pairs of numbers and find their sum, these two sums will be equal.  This property extends to any 3x3 grid of sequential numbers arranged in this format:<br/><br/>
 <img src="images/grid.gif" /><br/>
 Figure 2<br/><br/>
 Proof:<br/>
@@ -340,7 +341,7 @@ right-to-left
 </td>
 </tr>
 </table><br/>
-<li>Note that in each line of the Proof.1 and Proof.2 tables (including the Total lines), if you set the Figure 2 value equal to the Figure 1 value and solve for “x” the result will always be the value of “x” in the grid (in the of Figure 1 values, “x” will always evaluate to 1).  To further prove this, the final equation, 132x + 528, may be set to any horizontal or vertical total and the result will always the value of "x" in the grid.
+<li>Note that in each line of the Proof.1 and Proof.2 tables (including the Total lines), if you set the Figure 2 value equal to the Figure 1 value and solve for "x" the result will always be the value of "x" in the grid (in the of Figure 1 values, "x" will always evaluate to 1).  To further prove this, the final equation, 132x + 528, may be set to any horizontal or vertical total and the result will always the value of "x" in the grid.
 </ol><br/>
 <h2>Example:</h2><br/>
 To experiment, update the value of the red-outlined field and examine the Vertical and Horizontal totals.  These values, when set equal to 132x + 528, "x" will always evaluate to the value of the red-outlined field.<br/><br/>
@@ -363,6 +364,7 @@ To experiment, update the value of the red-outlined field and examine the Vertic
 <td><input type="number" id="x2" readonly /></td>
 </tr>
 </table>
+</div>
 <script type="text/javascript">
 function recalcGrid() {
     /*
