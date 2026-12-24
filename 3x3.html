@@ -2,11 +2,11 @@
 <head>
 <title>3x3 Grid</title>
 <style>
-table {
+table.withborder {
     border: 2px solid #000000;
     padding:4px;
 }
-td {
+td.withborder {
   border: 1px solid #000000; /* Adds borders to header and data cells */
   padding: 4px;           /* Adds space inside each cell */
 }
@@ -16,7 +16,7 @@ input#startx {
 </style>
 </head>
 <body>
-<div style="width:1024px">
+<div style="width:800px">
 Something we all have seen is a calculator keypad.  A 3x3 grid of numbers arranged a follows:<br/><br/>
 <img src="images/calc.gif" /><br/>
 Figure 1<br/><br/>
@@ -27,147 +27,147 @@ Proof:<br/>
 <ol>
 <li>Identify the vertically adjacent two-digit numbers using their variable form from Figure 2:<br/>
 <img src="images/vert.gif" /><br/><br/>
-<table>
+<table class="withborder">
 <tr>
-<td>
+<td class="withborder">
 <b>Orientation</b>
 </td>
-<td>
+<td class="withborder">
 <b>Variable Form (Figure 2)</b>
 </td>
-<td>
+<td class="withborder">
 <b>Numeric form (Figure 1)</b>
 </td>
 </tr>
 <tr>
-<td>
+<td class="withborder">
 lower-to-upper
 </td>
-<td>
+<td class="withborder">
 10x + x + 3
 </td>
-<td>
+<td class="withborder">
 14
 </td>
 </tr>
 <tr>
-<td>
+<td class="withborder">
 lower-to-upper
 </td>
-<td>
+<td class="withborder">
 10(x + 1) + x + 4
 </td>
-<td>
+<td class="withborder">
 25
 </td>
 </tr>
 <tr>
-<td>
+<td class="withborder">
 lower-to-upper
 </td>
-<td>
+<td class="withborder">
 10(x + 2) + x + 5
 </td>
-<td>
+<td class="withborder">
 36
 </td>
 </tr>
 <tr>
-<td>
+<td class="withborder">
 lower-to-upper
 </td>
-<td>
+<td class="withborder">
 10(x + 3) + x + 6
 </td>
-<td>
+<td class="withborder">
 47
 </td>
 </tr>
 <tr>
-<td>
+<td class="withborder">
 lower-to-upper
 </td>
-<td>
+<td class="withborder">
 10(x + 4) + x + 7
 </td>
-<td>
+<td class="withborder">
 58
 </td>
 </tr>
 <tr>
-<td>
+<td class="withborder">
 lower-to-upper
 </td>
-<td>
+<td class="withborder">
 10(x + 5) + x + 8
 </td>
-<td>
+<td class="withborder">
 69
 </td>
 </tr>
 <tr>
-<td>
+<td class="withborder">
 upper-to-lower
 </td>
-<td>
+<td class="withborder">
 10(x + 6) + x + 3
 </td>
-<td>
+<td class="withborder">
 74
 </td>
 </tr>
 <tr>
-<td>
+<td class="withborder">
 upper-to-lower
 </td>
-<td>
+<td class="withborder">
 10(x + 7) + x + 4
 </td>
-<td>
+<td class="withborder">
 85
 </td>
 </tr>
 <tr>
-<td>
+<td class="withborder">
 upper-to-lower
 </td>
-<td>
+<td class="withborder">
 10(x + 8) + x + 5
 </td>
-<td>
+<td class="withborder">
 96
 </td>
 </tr>
 <tr>
-<td>
+<td class="withborder">
 upper-to-lower
 </td>
-<td>
+<td class="withborder">
 10(x + 3) + x
 </td>
-<td>
+<td class="withborder">
 41
 </td>
 </tr>
 <tr>
-<td>
+<td class="withborder">
 upper-to-lower
 </td>
-<td>
+<td class="withborder">
 10(x + 4) + x + 1
 </td>
-<td>
+<td class="withborder">
 52
 </td>
 </tr>
 <tr>
-<td>
+<td class="withborder">
 upper-to-lower
 </td>
-<td>
+<td class="withborder">
 10(x + 5) + x + 2
 </td>
-<td>
+<td class="withborder">
 63
 </td>
 </tr>
@@ -175,10 +175,10 @@ upper-to-lower
 <td style="text-align:right;">
 <b>Totals</b>
 </td>
-<td>
+<td class="withborder">
 132x + 528
 </td>
-<td>
+<td class="withborder">
 660
 </td>
 </tr>
@@ -187,156 +187,156 @@ upper-to-lower
 <img src="images/horiz.gif" /><br/><br/>
 <table>
 <tr>
-<td>
+<td class="withborder">
 <b>Orientation</b>
 </td>
-<td>
+<td class="withborder">
 <b>Variable Form (Figure 2)</b>
 </td>
-<td>
+<td class="withborder">
 <b>Numeric form (Figure 1)</b>
 </td>
 </tr>
 <tr>
-<td>
+<td class="withborder">
 left-to-right
 </td>
-<td>
+<td class="withborder">
 10x + x + 1
 </td>
-<td>
+<td class="withborder">
 12
 </td>
 </tr>
 <tr>
-<td>
+<td class="withborder">
 left-to-right
 </td>
-<td>
+<td class="withborder">
 10(x + 1) + x + 2
 </td>
-<td>
+<td class="withborder">
 23
 </td>
 </tr>
 <tr>
-<td>
+<td class="withborder">
 left-to-right
 </td>
-<td>
+<td class="withborder">
 10(x + 3) + x + 4
 </td>
-<td>
+<td class="withborder">
 45
 </td>
 </tr>
 <tr>
-<td>
+<td class="withborder">
 left-to-right
 </td>
-<td>
+<td class="withborder">
 10(x + 4) + x + 5
 </td>
-<td>
+<td class="withborder">
 56
 </td>
 </tr>
 <tr>
-<td>
+<td class="withborder">
 left-to-right
 </td>
-<td>
+<td class="withborder">
 10(x + 6) + x + 7
 </td>
-<td>
+<td class="withborder">
 78
 </td>
 </tr>
 <tr>
-<td>
+<td class="withborder">
 left-to-right
 </td>
-<td>
+<td class="withborder">
 10(x + 7) + x + 8
 </td>
-<td>
+<td class="withborder">
 89
 </td>
 </tr>
 <tr>
-<td>
+<td class="withborder">
 right-to-left
 </td>
-<td>
+<td class="withborder">
 10(x + 8) + x + 7
 </td>
-<td>
+<td class="withborder">
 98
 </td>
 </tr>
 <tr>
-<td>
+<td class="withborder">
 right-to-left
 </td>
-<td>
+<td class="withborder">
 10(x + 7) + x + 6
 </td>
-<td>
+<td class="withborder">
 87
 </td>
 </tr>
 <tr>
-<td>
+<td class="withborder">
 right-to-left
 </td>
-<td>
+<td class="withborder">
 10(x + 5) + x + 4
 </td>
-<td>
+<td class="withborder">
 65
 </td>
 </tr>
 <tr>
-<td>
+<td class="withborder">
 right-to-left
 </td>
-<td>
+<td class="withborder">
 10(x + 4) + x + 3
 </td>
-<td>
+<td class="withborder">
 54
 </td>
 </tr>
 <tr>
-<td>
+<td class="withborder">
 right-to-left
 </td>
-<td>
+<td class="withborder">
 10(x + 2) + x + 1
 </td>
-<td>
+<td class="withborder">
 32
 </td>
 </tr>
 <tr>
-<td>
+<td class="withborder">
 right-to-left
 </td>
-<td>
+<td class="withborder">
 10(x + 1) + x
 </td>
-<td>
+<td class="withborder">
 21
 </td>
 </tr>
 <tr>
-<td style="text-align:right;">
+<td class="withborder" style="text-align:right;">
 <b>Totals</b>
 </td>
-<td>
+<td class="withborder">
 132x + 528
 </td>
-<td>
+<td class="withborder">
 660
 </td>
 </tr>
@@ -345,23 +345,41 @@ right-to-left
 </ol><br/>
 <h2>Example:</h2><br/>
 To experiment, update the value of the red-outlined field and examine the Vertical and Horizontal totals.  These values, when set equal to 132x + 528, "x" will always evaluate to the value of the red-outlined field.<br/><br/>
-<label for="vert">Vertical Total</label><input type="number" id="vert" readonly /><br/>
-<label for="horiz">Horizontal Total</label><input type="number" id="horiz" readonly /><br/>
 <table>
 <tr>
-<td><input type="number" id="x6" readonly /></td>
-<td><input type="number" id="x7" readonly /></td>
-<td><input type="number" id="x8" readonly /></td>
+<td>
+Vertical Total
+</td>
+<td></td>
+<td>
+Horizontal Total
+</td>
 </tr>
 <tr>
-<td><input type="number" id="x3" readonly /></td>
-<td><input type="number" id="x4" readonly /></td>
-<td><input type="number" id="x5" readonly /></td>
+<td>
+<input type="number" id="vert" readonly />
+</td>
+<td id="totsequal">=</td>
+<td>
+<input type="number" id="horiz" readonly />
+</td>
+</tr>
+</table><br/>
+<table style="margin-bottom:50px;">
+<tr>
+<td class="withborder"><input type="number" id="x6" readonly /></td>
+<td class="withborder"><input type="number" id="x7" readonly /></td>
+<td class="withborder"><input type="number" id="x8" readonly /></td>
 </tr>
 <tr>
-<td><input type="number" id="startx" placeholder="First Number" /></td>
-<td><input type="number" id="x1" readonly /></td>
-<td><input type="number" id="x2" readonly /></td>
+<td class="withborder"><input type="number" id="x3" readonly /></td>
+<td class="withborder"><input type="number" id="x4" readonly /></td>
+<td class="withborder"><input type="number" id="x5" readonly /></td>
+</tr>
+<tr>
+<td class="withborder"><input type="number" id="startx" placeholder="First Number" /></td>
+<td class="withborder"><input type="number" id="x1" readonly /></td>
+<td class="withborder"><input type="number" id="x2" readonly /></td>
 </tr>
 </table>
 </div>
@@ -398,6 +416,14 @@ function recalcGrid() {
     
     document.getElementById('horiz').value = horiz;
     document.getElementById('vert').value = vert;
+    if (vert == horiz) {
+        totalsAreEqual.style.color = "#000000";
+	totalsAreEqual.style.fontWeight = "bold";
+    }
+    else {
+        totalsAreEqual.style.color = "#ff0000";
+	totalsAreEqual.style.fontWeight = "normal"; 
+    }
 }
 
 document.body.onload = function() {
