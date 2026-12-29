@@ -345,7 +345,8 @@ right-to-left
 </ol><br/>
 <h2>Example:</h2><br/>
 To experiment, update the value of the red-outlined field and examine the Vertical and Horizontal totals.  These values, when set equal to 132x + 528, "x" will always evaluate to the value of the red-outlined field.<br/><br/>
-<label for="totals">Total</label><input type="number" id="totals" readonly /><br/>
+132x + 628 = <input type="number" id="totals" readonly /><br/>
+Therefore, x = <input type="number" id="xval" readonly /><br/><br/>
 <table style="margin-bottom:50px;">
 <tr>
 <td class="withborder"><input type="number" id="x6" readonly /></td>
@@ -395,14 +396,8 @@ function recalcGrid() {
     var vert = vtb + vbt;
     var horiz = hrl + hlr;
     
-    if (vert == horiz) {
-        document.getElementById('totals').value = horiz;
-	document.getElementById('totals').style.color = '#000000';
-    }
-    else {
-        document.getElementById('totals').value = -1;
-	document.getElementById('totals').style.color = '#ff0000';
-    }
+    document.getElementById('totals').value = horiz;
+    document.getElementById('xval').value = x;
 }
 
 document.body.onload = function() {
